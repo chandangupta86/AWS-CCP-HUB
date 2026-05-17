@@ -7,8 +7,8 @@ export const M = {
   outlineStrong: "#BDBDBD",
   onBg: "#212121",
   onSurface: "#212121",
-  secondary: "#616161",
-  tertiary: "#9E9E9E",
+  secondary: "#3D3D3D",
+  tertiary: "#5F6368",
   disabled: "#BDBDBD",
   primary: "#212121",
   onPrimary: "#FFFFFF",
@@ -32,7 +32,7 @@ export const GLOBAL = `
   @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap');
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body { background: #FFFFFF; color: #212121; font-family: 'Roboto', system-ui, sans-serif; font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  body { background: #FFFFFF; color: #212121; font-family: 'Roboto', system-ui, sans-serif; font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
   ::-webkit-scrollbar { width: 6px; }
   ::-webkit-scrollbar-track { background: #F5F5F5; }
   ::-webkit-scrollbar-thumb { background: #BDBDBD; border-radius: 3px; }
@@ -46,12 +46,12 @@ export const GLOBAL = `
   .md-title-l { font-size: 22px; font-weight: 400; line-height: 1.27; }
   .md-title-m { font-size: 16px; font-weight: 500; line-height: 1.5; letter-spacing: 0.15px; }
   .md-title-s { font-size: 14px; font-weight: 500; line-height: 1.43; letter-spacing: 0.1px; }
-  .md-body-l { font-size: 16px; font-weight: 400; line-height: 1.5; letter-spacing: 0.5px; }
-  .md-body-m { font-size: 14px; font-weight: 400; line-height: 1.43; letter-spacing: 0.25px; }
-  .md-body-s { font-size: 12px; font-weight: 400; line-height: 1.33; letter-spacing: 0.4px; }
-  .md-label-l { font-size: 14px; font-weight: 500; line-height: 1.43; letter-spacing: 0.1px; }
-  .md-label-m { font-size: 12px; font-weight: 500; line-height: 1.33; letter-spacing: 0.5px; }
-  .md-label-s { font-size: 11px; font-weight: 500; line-height: 1.45; letter-spacing: 0.5px; }
+  .md-body-l { font-size: 17px; font-weight: 400; line-height: 1.6; letter-spacing: 0.3px; }
+  .md-body-m { font-size: 15px; font-weight: 400; line-height: 1.55; letter-spacing: 0.2px; }
+  .md-body-s { font-size: 13px; font-weight: 400; line-height: 1.5; letter-spacing: 0.2px; }
+  .md-label-l { font-size: 15px; font-weight: 500; line-height: 1.43; letter-spacing: 0.1px; }
+  .md-label-m { font-size: 13px; font-weight: 500; line-height: 1.38; letter-spacing: 0.4px; }
+  .md-label-s { font-size: 12px; font-weight: 500; line-height: 1.45; letter-spacing: 0.4px; }
   .md-headline-l { font-size: 32px; font-weight: 400; line-height: 1.25; }
   .md-headline-m { font-size: 28px; font-weight: 400; line-height: 1.29; }
   @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
